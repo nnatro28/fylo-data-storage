@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+
+body {
+    background: rgba(12, 18, 44, 1);
+}
+
+.bg-image {
+    position: absolute;
+    width: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 385px;
+}
+
+.fylo-section {
+    margin-top: 300px;
+    margin-left: 280px;
+    background: rgb(25, 40, 100);
+    width: 350px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px 100px 10px 10px;
+    position: absolute;
+}
+
+.fylo-logo {
+    margin-bottom: 30px;
+    margin-right: 150px;
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 25px;
+    margin-right: 85px;
+    margin-bottom: 30px;
+}
+
+.icon {
+    padding: 15px;
+    background-color: rgb(10, 16, 41);
+    border-radius: 10px;
+}
+
+.storage-section {
+    background: rgb(25, 40, 100);
+    border-radius: 10px;
+    width: 500px;
+    height: 150px;
+    margin-top: 350px;
+    position: absolute;
+    margin-left: 700px;
+
+}
+
+.storage-text {
+    font-size: 16px;
+    color: rgb(193, 196, 205);
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.storage-span {
+    font-family: Raleway, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+}
+
+.full-storage {
+    margin-left: 20px;
+    margin-top: 30px;
+    border-radius: 20px;
+    width: 450px;
+    height: 15px;
+    background-color: rgb(16, 25, 64);
+    position: absolute;
+}
+
+.used-storage {
+    border-radius: 20px;
+    margin-left: 22.5px;
+    width: 380px;
+    height: 10px;
+    background-color: rgb(205, 23, 95);
+    margin-top: 32.5px;
+    position: absolute;
+}
+
+.white-dot {
+    border-radius: 360px;
+    width: 8px;
+    height: 8px;
+    background-color: rgb(255, 255, 255);
+    margin-top: 33.5px;
+    margin-left: 393.5px;
+}
+
+.storage-size {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 350px;
+    margin-top: 20px;
+}
+
+.storage-0 {
+    font-family: Raleway, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+}
+
+.storage-1000 {
+    font-family: Raleway, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+}
